@@ -1,0 +1,105 @@
+Company Name               | Stock Name | Filing Time | New Product                                                 | Product Description
+-----------------------------------------------------------------------------------------------------------------------------------------
+Apple Inc.                 | AAPL       | 2026-04-30  | iPhone 17e                                                  | A new iPhone model with an M4 chip.
+Apple Inc.                 | AAPL       | 2026-04-30  | M4-powered iPad Air                                         | A new iPad model with an M4 chip.
+Apple Inc.                 | AAPL       | 2026-04-30  | MacBook Neo                                                 | A new MacBook model with improved performance.
+Apple Inc.                 | AAPL       | 2025-10-30  | iPhone 17                                                   | A new iPhone model with improved features.
+Apple Inc.                 | AAPL       | 2025-10-30  | iPhone 17 Pro                                               | A high-end iPhone model with advanced features.
+Apple Inc.                 | AAPL       | 2025-10-30  | iPhone Air                                                  | A new iPhone model with improved features.
+Apple Inc.                 | AAPL       | 2025-10-30  | AirPods Pro 3                                               | An updated version of AirPods Pro with improved features.
+Apple Inc.                 | AAPL       | 2025-10-30  | Apple Watch                                                 | A new Apple Watch model with improved features.
+Apple Inc.                 | AAPL       | 2025-10-30  | MacBook Pro                                                 | A new MacBook Pro model with improved features.
+NVIDIA CORP                | NVDA       | 2026-08-26  | NVIDIA Vera                                                 | The first CPU built for AI agents
+NVIDIA CORP                | NVDA       | 2026-08-26  | NVIDIA Alpamayo 2 Super                                     | Frontier open reasoning model for safe robotaxi and autonomous vehicle development
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA Nemotron                                             | An advanced open AI model development platform.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA BioNeMo                                              | An advanced open AI model development platform.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA Ising                                                | An advanced open AI model development platform.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA Nemotron Coalition                                   | A coalition of developers using the NVIDIA Nemotron platform.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA DRIVE Hyperion                                       | A platform for next-generation autonomous driving.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA Halos OS                                             | A unified safety architecture for AI-driven vehicles.
+NVIDIA CORP                | NVDA       | 2026-05-20  | NVIDIA Cosmos                                               | A new AI model development platform.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Helios                                                  | The world’s most powerful AI server rack.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Instinct MI450 Series GPUs                              | A series of high-performance GPUs for data center applications.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | 6th Gen EPYC CPUs                                           | A new generation of high-performance CPUs for data center applications.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Instinct MI350P GPUs                                    | A new series of high-performance GPUs for AI acceleration and existing infrastructure.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Ryzen AI Embedded X100 Series processors                | Processors integrating x86 CPU, GPU, and AI acceleration for robotics, industrial automation, and intelligent embedded systems.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Kria AI SOMs                                            | System-on-Module (SoM) solutions for physical AI applications.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | AMD Kria AI Robotics Developer Platform                     | A platform for developing AI-powered robotics applications.
+Advanced Micro Devices Inc | AMD        | 2026-08-04  | Versal Premium Series Gen 2 Memory on Package adaptive SoCs | SoCs with adaptive memory for speeding data transfer in various workloads.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | AMD Ryzen AI PRO 400 Series processors                      | Next-generation enterprise desktop PCs with Copilot+ experiences.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | Ryzen 9950X3D2 Dual Edition processors                      | Enhanced performance for creative and developer workloads with dual stacks of 3D V-Cache.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | FSR 4.1                                                     | Improved raytracing performance for high-quality visuals.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | Ray Regeneration 1.1                                        | Improved raytracing performance for high-quality visuals.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | Kintex UltraScale+ Gen 2 family of mid-range FPGAs          | Advanced memory bandwidth and I/O performance for industrial, imaging and broadcast applications.
+Advanced Micro Devices Inc | AMD        | 2026-05-05  | Ryzen AI Embedded P100 Series processors                    | Scalable, power-efficient AI compute for industrial and edge applications.
+Salesforce, Inc.           | CRM        | 2026-09-17  | Slack Code                                                  | A new feature in Slack that enables developers to write code directly within the platform.
+Salesforce, Inc.           | CRM        | 2026-09-17  | Slackbot in Channels                                        | A new feature that allows Slackbot to interact with users in channels.
+Salesforce, Inc.           | CRM        | 2026-09-17  | Slackbot Live                                               | A new feature that enables real-time conversations between users and Slackbot.
+Amazon.com Inc             | AMZN       | 2026-07-30  | Graviton5                                                   | A cloud computing instance with up to 30-40% better price-performance than comparable instances.
+Amazon.com Inc             | AMZN       | 2026-07-30  | Amazon Bedrock                                              | A platform providing the best selection of leading models, at superior performance, and with governance and security controls.
+Amazon.com Inc             | AMZN       | 2026-07-30  | AWS Secret Cloud for Industry                               | A cloud platform for defense contractors, providing a faster, more secure path to classified innovation.
+Amazon.com Inc             | AMZN       | 2026-07-30  | Amazon Supply Chain Services                                | A supply chain platform allowing businesses to move, store, and deliver products using Amazon's supply chain.
+Amazon.com Inc             | AMZN       | 2026-07-30  | Proteus                                                     | An autonomous robot assisting Amazon fulfillment center employees by moving goods up to 1,300 pounds.
+Amazon.com Inc             | AMZN       | 2026-07-30  | Ads Agent                                                   | An AI-powered tool simplifying advertising campaign planning, launching, and management.
+Amazon.com Inc             | AMZN       | 2026-04-29  | Amazon Bio Discovery                                        | An agentic AI application designed to accelerate drug discovery.
+Amazon.com Inc             | AMZN       | 2026-04-29  | Amazon Now                                                  | Ultra-fast delivery service available in parts of Tokyo and eight major cities in Brazil.
+Amazon.com Inc             | AMZN       | 2026-04-29  | Health AI                                                   | A 24/7 AI-powered personal health agent backed by One Medical clinicians.
+Amazon.com Inc             | AMZN       | 2026-04-29  | Same-Day Amazon Pharmacy delivery                           | A delivery service expanding to nearly 4,500 U.S. cities and towns by year-end.
+Amazon.com Inc             | AMZN       | 2026-04-29  | Sponsored Products and Brand Prompts in Rufus               | An AI shopping assistant feature that automatically surfaces relevant product details.
+HP Inc                     | HPQ        | 2026-05-27  | AI PCs                                                      | Intelligent devices with AI capabilities.
+HP Inc                     | HPQ        | 2026-05-27  | Z workstations                                              | AI-powered workstations.
+HP Inc                     | HPQ        | 2026-05-27  | AI-powered print                                            | Print technology with AI capabilities.
+HP Inc                     | HPQ        | 2026-05-27  | HP IQ                                                       | Service that simplifies work and improves productivity.
+APPLIED MATERIALS INC /DE  | AMAT       | 2026-08-13  | New deposition and etch systems                             | Helps extend scaling in logic and memory for next-generation AI chips.
+APPLIED MATERIALS INC /DE  | AMAT       | 2026-08-13  | SENZ                                                        | Integrated ambient visual platform for AI-powered next-generation display smart glasses.
+Arista Networks, Inc.      | ANET       | 2026-08-04  | AI fabric platforms                                         | Liquid-cooled options for scale-up, scale-out, and scale-across networks.
+Arista Networks, Inc.      | ANET       | 2026-08-04  | 7060XE7 Series                                              | Next-generation 1.6-terabit portfolio for AI fabrics
+Arista Networks, Inc.      | ANET       | 2026-02-12  | Data and AI Center Networks                                 | Next generation data and AI center networks.
+Arista Networks, Inc.      | ANET       | 2026-02-12  | Massive Scale Campus Mobility                               | Innovations for massive scale campus mobility.
+Arista Networks, Inc.      | ANET       | 2026-02-12  | Cognitive Campus Switches                                   | Cognitive campus switches for the industrial edge.
+Arista Networks, Inc.      | ANET       | 2026-02-12  | ESUN                                                        | An open OCP workstream committed to open standards-based solutions for scale-up, based on Ethernet, and open to all.
+Fortinet, Inc.             | FTNT       | 2026-07-29  | FortiGate 1200G series                                      | A firewall and SASE solution combining local enforcement and cloud-delivered security.
+Fortinet, Inc.             | FTNT       | 2026-07-29  | FortiSOC                                                    | A cloud-delivered SOC platform bringing together six core security operations functions into a single AI SOC experience.
+ServiceNow, Inc.           | NOW        | 2026-10-28  | Flow                                                        | An AI-native service desk that operates outside the ServiceNow AI Platform, deploying instantly for any sized team or enterprise.
+ServiceNow, Inc.           | NOW        | 2026-10-28  | Autonomous Security                                         | A suite of six unified security solutions to help enterprises prevent and remediate cyber risk.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | ServiceNow Otto                                             | A unified AI experience combining intelligence from Now Assist, Moveworks, and AI Experience.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | Autonomous Workforce - AI specialists                       | AI specialists for IT, customer relationship management, employee services, and security and risk.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | Autonomous Security & Risk AI specialist                    | Combines capabilities from Armis, Veza, and AI Control Tower to govern AI agents, identities, and connected assets.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | Context Engine                                              | Gives enterprises live, governed data for autonomous AI to act, mapping people, assets, and policies in real time.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | Autonomous Data Analytics                                   | Enables enterprises to get live, governed data for autonomous AI to act, mapping people, assets, and policies in real time.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | ServiceNow Action Fabric                                    | Enables ServiceNow and third-party AI to securely take action through ServiceNow workflows.
+ServiceNow, Inc.           | NOW        | 2026-07-22  | Project Arc                                                 | An enterprise autonomous desktop agent secured by NVIDIA OpenShell.
+ServiceNow, Inc.           | NOW        | 2026-04-22  | Autonomous Workforce                                        | A new class of AI specialists that execute enterprise jobs end-to-end with built-in governance and human oversight.
+ServiceNow, Inc.           | NOW        | 2026-04-22  | Level 1 Service Desk AI Specialist                          | An AI specialist that autonomously diagnoses and resolves common IT support requests.
+ServiceNow, Inc.           | NOW        | 2026-04-22  | Healthcare Operations                                       | A solution that embeds a shared operational system of record directly into the electronic medical record system.
+ServiceNow, Inc.           | NOW        | 2026-04-22  | Industrial Connected Workforce                              | A platform that connects fragmented quality, warranty, orders, and quoting systems in a single operational view.
+ServiceNow, Inc.           | NOW        | 2026-01-28  | ServiceNow AI Platform                                      | An AI platform for enterprises to drive agentic AI experiences.
+ServiceNow, Inc.           | NOW        | 2026-01-28  | Microsoft Agent 365                                         | An integration with Microsoft Agent 365 for agentic AI orchestration and governance.
+Johnson & Johnson          | JNJ        | 2026-10-13  | IMAAVY                                                      | First-ever treatment for warm autoimmune hemolytic anemia (wAIHA)
+Johnson & Johnson          | JNJ        | 2026-10-13  | TECVAYLI                                                    | Treatment for early line relapsed/refractory multiple myeloma when combined with DARZALEX FASPRO
+Johnson & Johnson          | JNJ        | 2026-10-13  | DARZALEX FASPRO                                             | Combination treatment for early line relapsed/refractory multiple myeloma
+Johnson & Johnson          | JNJ        | 2026-07-15  | THERMOCOOL SMARTTOUCH SF Platform                           | A platform for treating atrial fibrillation
+Johnson & Johnson          | JNJ        | 2026-07-15  | CAPLYTA                                                     | A medication for treating schizophrenia
+Johnson & Johnson          | JNJ        | 2026-07-15  | Shockwave C2 Aero Coronary IVL Catheter                     | A medical device for treating coronary artery disease
+Johnson & Johnson          | JNJ        | 2026-07-15  | CARTOSOUND SONATA                                           | A sound therapy device for treating arrhythmias
+Johnson & Johnson          | JNJ        | 2026-04-14  | TECNIS PureSee Intraocular Lens                             | Breakthrough solution for U.S. cataract patients
+Johnson & Johnson          | JNJ        | 2026-04-14  | TECVAYLI plus DARZALEX FASPRO                               | Potential new standard of care for relapsed/refractory multiple myeloma
+Johnson & Johnson          | JNJ        | 2026-04-14  | IMAAVY (nipocalimab-aahu)                                   | First-ever FDA-approved treatment for warm autoimmune hemolytic anemia (wAIHA)
+Johnson & Johnson          | JNJ        | 2026-04-14  | RYBREVANT FASPRO                                            | EGFR-targeted therapy that can be administered once a month
+Johnson & Johnson          | JNJ        | 2026-04-14  | VARIPULSE Pro                                               | Pulsed field ablation portfolio in Europe
+Johnson & Johnson          | JNJ        | 2026-04-14  | ICOTYDE                                                     | First-line systemic treatment of plaque psoriasis with a targeted oral peptide
+Johnson & Johnson          | JNJ        | 2026-01-21  | TRUFILL n-BCA Liquid Embolic System                         | Liquid embolic system for treating symptomatic chronic subdural hematoma.
+Johnson & Johnson          | JNJ        | 2026-01-21  | LAZCLUZE                                                    | Combination regimen for treating metastatic castration-sensitive prostate cancer.
+Johnson & Johnson          | JNJ        | 2026-01-21  | AKEEGA                                                      | Precision therapy for BRCA2-mutated metastatic castration-sensitive prostate cancer.
+Johnson & Johnson          | JNJ        | 2026-01-21  | nipocalimab                                                 | Investigational FcRn blocker for reducing SLE activity.
+Johnson & Johnson          | JNJ        | 2025-10-14  | TREMFYA                                                     | IL-23 inhibitor for pediatric plaque psoriasis and active psoriatic arthritis treatment
+Johnson & Johnson          | JNJ        | 2025-10-14  | Icotrokinra                                                 | Treatment for adults and adolescents with plaque psoriasis
+Johnson & Johnson          | JNJ        | 2025-10-14  | ACUVUE OASYS MAX 1-Day                                      | Contact lens for astigmatism correction
+Johnson & Johnson          | JNJ        | 2025-10-14  | VARIPULSE Platform                                          | Real-world study platform
+Johnson & Johnson          | JNJ        | 2025-10-14  | INLEXZO                                                     | Gemcitabine intravesical system for bladder cancer treatment
+Merck & Co., Inc.          | MRK        | 2026-04-30  | IDVYNSO                                                     | A once-daily, oral treatment for certain adults with HIV.
+Merck & Co., Inc.          | MRK        | 2026-04-30  | KEYTRUDA QLEX                                               | A label update for KEYTRUDA based on results from Phase 2 MK-3475A-F11.
+Merck & Co., Inc.          | MRK        | 2026-02-03  | WINREVAIR                                                   | A treatment for respiratory conditions.
+Merck & Co., Inc.          | MRK        | 2026-02-03  | CAPVAXIVE                                                   | A vaccine.
+Merck & Co., Inc.          | MRK        | 2026-02-03  | ENFLONSIA                                                   | A treatment for respiratory conditions.
+Merck & Co., Inc.          | MRK        | 2026-02-03  | Padcev                                                      | A treatment for certain types of cancer.
